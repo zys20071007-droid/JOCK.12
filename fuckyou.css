@@ -1,0 +1,40 @@
+h1 {
+    font-size: 55px;
+    color :white;
+    text-align: center;
+}       
+{"path":"/tauri/D/A115510331/CSS/fuckyou.css"}#a1{
+    color: rgba(255, 10, 137, 0.69)
+}
+        
+th ,td{
+    border: solid 2px #00ff05;
+    padding: 10px,5px;    
+}
+th,td {
+    background-color: mediumaquamarine;
+
+}   
+            
+#a2{
+    color: blue
+}
+.Daddy ul {
+    list-style-type: none
+}
+.Daddy ul {
+    background-color:#c5f6f5
+}
+.Daddy ul{
+    padding: 4px;
+    margin: 0;
+}
+.Daddy ul li{
+    list-style-type: none;
+    display: inline;
+    margin: 50px 72px;
+    color: rgba(93, 87, 199, 0.68);
+    
+    
+}
+
